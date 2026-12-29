@@ -1,9 +1,8 @@
 name: Auto post to X
 
 on:
-  schedule:
-    # 09:00, 13:00, 20:00 JST (UTC cron). GitHub schedules may start several minutes late.
-    - cron: "0 0,4,11 * * *"
+  # Scheduled posting paused on 2026-12-30 JST at owner's request.
+  # To resume, explicitly restore schedule: cron "0 0,4,11 * * *".
   workflow_dispatch:
 
 concurrency:
